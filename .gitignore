@@ -1,0 +1,24 @@
+# OS / IDE
+.DS_Store
+.vs/
+.vscode/
+.idea/
+*.csproj
+*.sln
+*.slnx
+
+# Unity 생성물
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Ll]ogs/
+[Bb]uild*/
+[Uu]ser[Ss]ettings/
+*.apk
+*.aab
+*.unitypackage
+
+# 공개하지 않는 것: 기기 IP·토큰, 강의실 스캔 데이터
+DevAgentSettings.asset*
+Assets/MRSpaceTools/Imports/
+Assets/MRSpaceTools/Baked/
